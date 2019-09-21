@@ -1,0 +1,3 @@
+Welcome to the Vampiros-e-Lobisomens wiki!
+
+![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.ticketnews.com%2Fwp-content%2Fuploads%2F1436395186-twilight-main.jpg&imgrefurl=https%3A%2F%2Fwww.ticketnews.com%2F2019%2F05%2Fsymphony-to-play-concert-tour-twilight-series%2F&docid=IpjQvF0psIMejM&tbnid=8Wx5U_AccbsImM%3A&vet=1&w=1920&h=1080&bih=722&biw=1536&ved=2ahUKEwjWyZH0juLkAhXVB9QKHRksCtgQxiAoAHoECAEQFw&iact=c&ictx=1)
